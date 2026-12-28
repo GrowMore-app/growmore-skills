@@ -1,0 +1,14 @@
+{
+  "name": "growmore",
+  "description": "Claude skills from GrowMore for a shop's bookkeeping routine.",
+  "owner": {
+    "name": "GrowMore"
+  },
+  "plugins": [
+    {
+      "name": "growmore-skills",
+      "source": "./",
+      "description": "Claude skills for a shop owner or an accountant, run on GrowMore's books over MCP."
+    }
+  ]
+}

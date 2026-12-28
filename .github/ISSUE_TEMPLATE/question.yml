@@ -1,0 +1,11 @@
+name: A question about an example
+description: Ask about the code or the text in this repository
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Questions about your own shop go to support@letsgrowmore.app instead
+    validations:
+      required: true

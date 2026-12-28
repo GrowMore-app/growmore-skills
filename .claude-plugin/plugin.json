@@ -1,0 +1,9 @@
+{
+  "name": "growmore-skills",
+  "version": "0.1.0",
+  "description": "Claude skills for a shop owner or an accountant, run on GrowMore's books over MCP: close my day, chase late payers, review this month's spending, month-end pack, enter a supplier invoice.",
+  "author": { "name": "GrowMore" },
+  "homepage": "https://letsgrowmore.app/",
+  "repository": "https://github.com/GrowMore-app/growmore-skills",
+  "license": "MIT"
+}

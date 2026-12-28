@@ -1,0 +1,20 @@
+# growmore-skills
+
+> Claude skills for a shop owner or an accountant, run on GrowMore's books over MCP: close my day, chase late payers, review this month's spending, month-end pack.
+
+GrowMore is cloud double-entry accounting for shops and small businesses, with a built-in MCP server and an Agent2Agent (A2A) server. An AI agent reads the books and drafts documents; a person approves every draft, unless the shop's owner gives the agent a posting key for one kind of work with a daily cap.
+
+## Addresses
+- MCP server: https://app.letsgrowmore.app/mcp
+- Public demo shop, no account: https://app.letsgrowmore.app/mcp/ask/en
+- Agent Card (A2A): https://app.letsgrowmore.app/.well-known/agent-card.json
+
+## In this repository
+- [skills/](skills/): the five skills, one folder each
+- [template/](template/): a starting point for your own skill
+- [docs/tools-for-skills.md](docs/tools-for-skills.md): the tools a skill can rely on
+
+## More
+- Product facts for AI readers: https://letsgrowmore.app/llms.txt
+- Developer reference: https://letsgrowmore.app/developers/
+- The other repositories: https://github.com/GrowMore-app
