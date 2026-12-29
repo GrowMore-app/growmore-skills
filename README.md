@@ -93,7 +93,6 @@ GrowMore keeps a shop's books: invoicing, inventory, point of sale, cash, multi-
 ## More from GrowMore
 
 - [growmore-mcp](https://github.com/GrowMore-app/growmore-mcp): client configs and a no-account demo for the MCP server.
-- [growmore-a2a-examples](https://github.com/GrowMore-app/growmore-a2a-examples): send structured tasks from your own agent.
 
 ## Support and security
 
